@@ -27,7 +27,6 @@ concurrency:
 
 jobs:
   deploy:
-    if: ${{ hashFiles('cekprodukisrael_server/scloud.yaml') != '' }}
     runs-on: ubuntu-latest
     env:
       VERSION: '4.2.0'
@@ -52,6 +51,7 @@ jobs:
           echo "${XDG_STATE_HOME:-$HOME/.local/state}/Dart/install/bin" >> "$GITHUB_PATH"
 
       - uses: serverpod/serverpod_cloud_deploy@v1
+        if: ${{ hashFiles('cekprodukisrael_server/scloud.yaml') != '' }}
         with:
           token: ${{secrets.SERVERPOD_CLOUD_TOKEN}}
           project_dir: cekprodukisrael_server
