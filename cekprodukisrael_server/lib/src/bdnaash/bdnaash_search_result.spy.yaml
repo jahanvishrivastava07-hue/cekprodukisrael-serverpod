@@ -1,0 +1,8 @@
+### Response from bdnaash.com brand search.
+class: BdnaashSearchResult
+
+fields:
+  status: bool?
+  msg: String?
+  html: String?
+  statusClass: String?

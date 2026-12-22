@@ -1,0 +1,7 @@
+### Response from bdnaash.com search suggestions.
+class: BdnaashSuggestionsResult
+
+fields:
+  status: bool?
+  msg: String?
+  html: String?
